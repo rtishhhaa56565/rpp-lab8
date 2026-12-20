@@ -1,4 +1,5 @@
 def final_price(amount: int) -> int:
+    """Return the order price after applying the discount."""
     if amount <= 0:
         raise ValueError("Сумма заказа должна быть положительной")
     if amount >= 5000:
